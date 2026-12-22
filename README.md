@@ -17,6 +17,8 @@ Hi, I'm Yash. I study AI and machine learning, and I like building things people
 
 HR teams answer the same questions every day. This agent answers them from the company's own documents, and says "I don't know" when the answer isn't there. It can also check job applications, and it hides personal data. It's my capstone project, and it runs on a mock LLM, so you can try it without API keys.
 
+<img src="assets/ai-agents.svg" width="100%" alt="How the agent works. A message goes through a safety check, then a router picks the right step: search the documents or look up an application. The answer is returned, or I don&#39;t know.">
+
 `Python` `LangGraph` `RAG` `FastAPI` `MCP` · [Code](https://github.com/Elmozoop/naukri-support-agent-)
 
 ## Watching a highway get built, from space
@@ -47,7 +49,7 @@ Converting one photo shouldn't mean opening an app or uploading it to a website.
 
 <img src="https://raw.githubusercontent.com/Elmozoop/Elmozoop/output/contributions.svg" width="100%" alt="My GitHub contributions over the last year, drawn as a 3D landscape">
 
-The taller the block, the more I contributed that day. It redraws itself every morning.
+The taller the block, the more I contributed that day. Then the snake eats my whole year, and it grows back.
 
 ## What I build with
 
