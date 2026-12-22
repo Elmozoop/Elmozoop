@@ -1,12 +1,20 @@
 <img src="assets/hero.svg" width="100%" alt="Yash Raj, AI/ML student in Jaipur, India. I build AI agents, data projects and apps people can use.">
 
-Hi, I'm Yash, an AI/ML student from Jaipur, India. Here's what I've built, what each project does and how it works.
+Hi, I'm Yash, an AI/ML student from Jaipur, India. I build AI agents, data projects and apps, mostly in Python.
+
+## What I do
+
+<img src="assets/ai-agents.svg" width="100%" alt="AI agents. A question goes through a safety check, then a router picks the right step: search the documents or look up an application. The answer is returned, or I don&#39;t know.">
+
+**AI agents:** assistants that find the right information, use tools and admit when they don't know.
+
+<img src="assets/data-projects.svg" width="100%" alt="Data projects. A road route is cut into 2 km pieces, matched with satellite images, turned into two readings and a building stage, then shown on a live dashboard.">
+
+**Data projects:** turning raw data, such as satellite images, into something you can see and use.
 
 ## Projects
 
-### HR Support Agent
-
-**An AI assistant that answers a company's hiring-policy questions.**
+### HR Support Agent: an AI assistant for hiring questions
 
 <a href="https://github.com/Elmozoop/naukri-support-agent-"><img src="assets/support-agent.svg" width="100%" alt="Chat with the HR Support Agent. It answers a question about notice periods, and says I don&#39;t know when asked how to cook a risotto."></a>
 
@@ -17,9 +25,7 @@ Hi, I'm Yash, an AI/ML student from Jaipur, India. Here's what I've built, what 
 
 [View the code](https://github.com/Elmozoop/naukri-support-agent-)
 
-### Expressway Watch
-
-**A tracker that uses satellite images to show how much of India's new expressways has been built.**
+### Expressway Watch: a construction tracker for India's new expressways
 
 <a href="https://expresswaywatch.netlify.app"><img src="assets/expressway-watch.webp" width="100%" alt="The Expressway Watch dashboard, showing that 35% of the tracked Delhi-Amritsar-Katra Expressway is paved."></a>
 
@@ -30,9 +36,7 @@ Hi, I'm Yash, an AI/ML student from Jaipur, India. Here's what I've built, what 
 
 [Open the live dashboard](https://expresswaywatch.netlify.app) · [View the code](https://github.com/Elmozoop/expressway-watch)
 
-### Satsuma
-
-**A Windows app that converts and edits files while you drag them.**
+### Satsuma: a Windows app that converts files as you drag them
 
 <a href="https://github.com/Elmozoop/Satsuma/releases/latest"><img src="assets/satsuma.webp" width="100%" alt="Satsuma in use: a photo is dragged, a ring of formats opens, and the photo is dropped on WEBP."></a>
 
@@ -43,19 +47,32 @@ Hi, I'm Yash, an AI/ML student from Jaipur, India. Here's what I've built, what 
 
 [Download for Windows](https://github.com/Elmozoop/Satsuma/releases/latest) · [View the code](https://github.com/Elmozoop/Satsuma)
 
-### More projects
+### DocLens: a document summariser
 
-<p align="center">
-<a href="https://github.com/Elmozoop/doc-lens-"><img src="assets/doc-lens.svg" width="250" alt="DocLens, a document summariser"></a>
-<a href="https://github.com/Elmozoop/MessOs"><img src="assets/smart-mess.svg" width="250" alt="Smart Mess, a hostel food-waste app"></a>
-<a href="https://github.com/Elmozoop/Insight_XR"><img src="assets/insight-xr.svg" width="250" alt="Insight XR, 3D science lessons"></a>
-</p>
+<a href="https://github.com/Elmozoop/doc-lens-"><img src="assets/doc-lens.svg" width="100%" alt="DocLens, a document summariser"></a>
 
-**[DocLens](https://github.com/Elmozoop/doc-lens-): a document summariser.** Give it a PDF, Word or text file and it returns a summary, keywords and a mind map. It ranks sentences by how often key words appear and where they sit. Everything happens in your browser. Built with JavaScript.
+- **What it does:** give it a PDF, Word or text file and it returns a summary, keywords and a mind map.
+- **How it works:** it scores each sentence by how often key words appear and where it sits, then keeps the best ones. Everything happens in your browser.
 
-**[Smart Mess](https://github.com/Elmozoop/MessOs): a hostel food-waste app.** Students confirm or skip meals, so the kitchen knows how much to cook, and staff get a dashboard for tracking waste. It's a work in progress with no backend yet. Built with React, TypeScript and Tailwind CSS.
+[View the code](https://github.com/Elmozoop/doc-lens-)
 
-**[Insight XR](https://github.com/Elmozoop/Insight_XR): science lessons in 3D.** It has seven interactive lessons on topics such as circuits, DNA and the solar system, with quizzes and an AI tutor you can ask for help. Built with Three.js, Firebase and Gemini.
+### Smart Mess: a hostel food-waste app
+
+<a href="https://github.com/Elmozoop/MessOs"><img src="assets/smart-mess.svg" width="100%" alt="Smart Mess, a hostel food-waste app"></a>
+
+- **What it does:** students confirm or skip meals, so the kitchen knows how much to cook. Staff get a dashboard for tracking waste.
+- **Status:** work in progress. The screens are built, but there's no backend yet.
+
+[View the code](https://github.com/Elmozoop/MessOs)
+
+### Insight XR: science lessons in 3D
+
+<a href="https://github.com/Elmozoop/Insight_XR"><img src="assets/insight-xr.svg" width="100%" alt="Insight XR, science lessons in 3D"></a>
+
+- **What it does:** teaches seven topics, including circuits, DNA and the solar system, with 3D models you can move.
+- **How it helps you learn:** each topic has quizzes that explain the answers, plus an AI tutor you can ask for help.
+
+[View the code](https://github.com/Elmozoop/Insight_XR)
 
 ## My year on GitHub
 
