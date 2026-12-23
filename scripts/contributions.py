@@ -26,7 +26,7 @@ def load(user, source=None):
     return dict(sorted(counts.items()))
 
 
-def hunt(cells, food, length=9):
+def hunt(cells, food, length=14):
     """Walk the grid to the nearest uneaten day each time, without crossing the snake's own body."""
     food, path = set(food), [min(cells)]
     food.discard(path[0])
@@ -72,7 +72,7 @@ def draw(days, c):
     eaten = {}
     for i, cell in enumerate(path):
         eaten.setdefault(cell, i)
-    step, wait, regrow = .085, 1.2, 3.2
+    step, wait, regrow = .1, .6, 3.2
     loop = wait + len(path) * step + regrow
     pc = lambda t: f"{t * 100 / loop:.2f}%"
     css, floor, out = [], "", []
@@ -107,12 +107,19 @@ def draw(days, c):
     frames += [f"{pc(end)}{{opacity:1;transform:{move(path[-1])}}}", f"{pc(end + .6)},100%{{opacity:0;transform:{move(path[-1])}}}"]
     css.append(f".s{{opacity:0;animation:s {loop:.1f}s linear infinite}}@keyframes s{{{''.join(frames)}}}")
     snake = ""
-    for i in range(17, -1, -1):
-        size = 7.6 if i == 0 else 6.6 - i * .16
+    rest = len(path) // 2  # where the snake lies for people who have animations turned off
+    for i in range(27, -1, -1):
+        size = 15 if i == 0 else 12 - i * .22
         lag = i * step / 2
-        face = f'<circle cx="{sx - 2.6:.1f}" cy="{sy - 2:.1f}" r="1.5" fill="#14202a"/><circle cx="{sx + 2.6:.1f}" cy="{sy - 2:.1f}" r="1.5" fill="#14202a"/>' if i == 0 else ""
-        snake += (f'<g class="s" style="animation-delay:{lag:.3f}s"><ellipse cx="{sx:.1f}" cy="{sy:.1f}" rx="{size:.1f}" ry="{size * .86:.1f}" '
-                  f'fill="{"#ffffff" if i % 4 < 2 else "#ff8fc7"}" stroke="#14202a" stroke-width="1"/>{face}</g>')
+        face = ""
+        if i == 0:
+            for side in (-6, 6):
+                face += (f'<circle cx="{sx + side:.1f}" cy="{sy - 5:.1f}" r="5" fill="#ffffff" stroke="#14202a" stroke-width="1"/>'
+                         f'<circle cx="{sx + side:.1f}" cy="{sy - 4:.1f}" r="2.4" fill="#14202a"/>')
+            face += f'<path d="M{sx - 4:.1f},{sy + 5:.1f}q4,4 8,0" fill="none" stroke="#14202a" stroke-width="1.8" stroke-linecap="round"/>'
+        colour = "#ff5fb0" if i == 0 or i % 6 >= 3 else "#ffffff"
+        snake += (f'<g class="s" style="animation-delay:{lag:.3f}s;transform:{move(path[max(0, rest - i // 2)])}"><ellipse cx="{sx:.1f}" cy="{sy:.1f}" rx="{size:.1f}" ry="{size * .88:.1f}" '
+                  f'fill="{colour}" stroke="#14202a" stroke-width="1.4"/>{face}</g>')
     body = floor + "".join(out) + snake
     for x, m in months:
         px, py = (float(v) for v in pt(x, 7.9, 0).split(","))
@@ -125,7 +132,7 @@ def draw(days, c):
     for i, (n, label) in enumerate(stats):
         body += f'<text x="{40 + i * 190}" y="66" font-size="44" font-weight="800" fill="{c["text"]}">{n}</text><text x="{41 + i * 190}" y="92" font-size="19" fill="{c["muted"]}">{label}</text>'
     label = html.escape(f"{total} contributions in the last year, {active} active days, best streak {best} days")
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-label="{label}"><style>text{{font-family:{FONT}}}{''.join(css)}@media (prefers-reduced-motion:reduce){{g{{animation:none!important}}}}</style><rect x="1" y="1" width="838" height="418" rx="20" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>{body}</svg>'''
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-label="{label}"><style>text{{font-family:{FONT}}}{''.join(css)}@media (prefers-reduced-motion:reduce){{g{{animation:none!important}}.s{{opacity:1}}}}</style><rect x="1" y="1" width="838" height="418" rx="20" fill="{c["bg"]}" stroke="{c["line"]}" stroke-width="2"/>{body}</svg>'''
 
 
 if __name__ == "__main__":
