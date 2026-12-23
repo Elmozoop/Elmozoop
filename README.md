@@ -1,15 +1,15 @@
 <img src="assets/hero.svg" width="100%" alt="Yash Raj, AI/ML student in Jaipur, India. I build AI agents, data projects and apps people can use.">
 
-Hi, I'm Yash. I study AI and machine learning, and I like building things people can open and try. Here's everything on this page in one glance:
+Hi, I'm Yash. I study AI and machine learning, and I like building things people can open and try. These are my projects. Click one to open it.
 
-| Project | What it is | Try it |
-|:--|:--|:--|
-| **HR Support Agent** | An AI assistant that answers hiring questions | [Code](https://github.com/Elmozoop/naukri-support-agent-) |
-| **Expressway Watch** | A tracker that shows India's new expressways being built | [Live site](https://expresswaywatch.netlify.app) |
-| **Satsuma** | A Windows app that converts files as you drag them | [Download](https://github.com/Elmozoop/Satsuma/releases/latest) |
-| **DocLens** | A document summariser that runs in your browser | [Code](https://github.com/Elmozoop/doc-lens-) |
-| **Smart Mess** | An app that helps hostels waste less food | [Code](https://github.com/Elmozoop/MessOs) |
-| **Insight XR** | Science lessons in 3D, with an AI tutor | [Code](https://github.com/Elmozoop/Insight_XR) |
+<p align="center">
+<a href="https://github.com/Elmozoop/naukri-support-agent-"><img src="assets/tile-hr.svg" width="270" alt="HR Support Agent. An AI assistant that answers hiring questions. Code."></a>
+<a href="https://expresswaywatch.netlify.app"><img src="assets/tile-expressway.svg" width="270" alt="Expressway Watch. Shows India&#x27;s new expressways being built. Live site."></a>
+<a href="https://github.com/Elmozoop/Satsuma/releases/latest"><img src="assets/tile-satsuma.svg" width="270" alt="Satsuma. A Windows app that converts files as you drag them. Download."></a>
+<a href="https://github.com/Elmozoop/doc-lens-"><img src="assets/tile-doclens.svg" width="270" alt="DocLens. A document summariser that runs in your browser. Code."></a>
+<a href="https://github.com/Elmozoop/MessOs"><img src="assets/tile-smartmess.svg" width="270" alt="Smart Mess. An app that helps hostels waste less food. Code."></a>
+<a href="https://github.com/Elmozoop/Insight_XR"><img src="assets/tile-insightxr.svg" width="270" alt="Insight XR. Science lessons in 3D, with an AI tutor. Code."></a>
+</p>
 
 ## An assistant that knows its limits
 
