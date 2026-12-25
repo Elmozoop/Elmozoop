@@ -6,7 +6,7 @@ Hi, I'm Yash. I study AI and machine learning, and I like building things people
 <a href="https://github.com/Elmozoop/naukri-support-agent-"><img src="assets/tile-hr.svg" width="270" alt="HR Support Agent. An AI assistant that answers hiring questions. Code."></a>
 <a href="https://expresswaywatch.netlify.app"><img src="assets/tile-expressway.svg" width="270" alt="Expressway Watch. Shows India&#x27;s new expressways being built. Live site."></a>
 <a href="https://github.com/Elmozoop/Satsuma/releases/latest"><img src="assets/tile-satsuma.svg" width="270" alt="Satsuma. A Windows app that converts files as you drag them. Download."></a>
-<a href="https://github.com/Elmozoop/doc-lens-"><img src="assets/tile-doclens.svg" width="270" alt="DocLens. A document summariser that runs in your browser. Code."></a>
+<a href="https://github.com/Elmozoop/murmuration"><img src="assets/tile-murmuration.svg" width="270" alt="Murmuration. Birds that write your message in the sky. Code."></a>
 <a href="https://github.com/Elmozoop/MessOs"><img src="assets/tile-smartmess.svg" width="270" alt="Smart Mess. An app that helps hostels waste less food. Code."></a>
 <a href="https://github.com/Elmozoop/Insight_XR"><img src="assets/tile-insightxr.svg" width="270" alt="Insight XR. Science lessons in 3D, with an AI tutor. Code."></a>
 </p>
@@ -40,7 +40,7 @@ Converting one photo shouldn't mean opening an app or uploading it to a website.
 ## Smaller experiments
 
 <p align="center">
-<a href="https://github.com/Elmozoop/doc-lens-"><img src="assets/doc-lens.svg" width="250" alt="DocLens summarises PDFs and Word files in your browser, so nothing gets uploaded."></a>
+<a href="https://github.com/Elmozoop/murmuration"><img src="assets/murmuration.svg" width="250" alt="Murmuration: type a message and 5,200 starlings fly into the words over a sunset lake."></a>
 <a href="https://github.com/Elmozoop/MessOs"><img src="assets/smart-mess.svg" width="250" alt="Smart Mess: students confirm meals, so hostels waste less food. Frontend, in progress."></a>
 <a href="https://github.com/Elmozoop/Insight_XR"><img src="assets/insight-xr.svg" width="250" alt="Insight XR: science lessons you can turn around in 3D, with quizzes and an AI tutor."></a>
 </p>
